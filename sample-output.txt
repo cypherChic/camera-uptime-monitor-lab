@@ -1,0 +1,11 @@
+Camera check-in report (UTC)
+Hall: 4 online, 2 offline, 0 missing / 6 scheduled
+  Check-in coverage: 100.0%; online among received: 66.7%
+  Offline reports: 08:10, 08:15
+Storage: 4 online, 0 offline, 2 missing / 6 scheduled
+  Check-in coverage: 66.7%; online among received: 100.0%
+  Missing reports: 08:10, 08:15
+Entry: 0 online, 0 offline, 6 missing / 6 scheduled
+  Check-in coverage: 0.0%; online among received: N/A
+  Missing reports: 08:00, 08:05, 08:10, 08:15, 08:20, 08:25
+Check-ins are samples, not proof of continuous uptime or exact outage length.

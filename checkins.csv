@@ -1,0 +1,11 @@
+camera,timestamp,status
+Hall,2026-12-14T08:00:00+00:00,online
+Hall,2026-12-14T08:05:00+00:00,online
+Hall,2026-12-14T08:10:00+00:00,offline
+Hall,2026-12-14T08:15:00+00:00,offline
+Hall,2026-12-14T08:20:00+00:00,online
+Hall,2026-12-14T08:25:00+00:00,online
+Storage,2026-12-14T08:00:00+00:00,online
+Storage,2026-12-14T08:05:00+00:00,online
+Storage,2026-12-14T08:20:00+00:00,online
+Storage,2026-12-14T08:25:00+00:00,online
